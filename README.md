@@ -1,6 +1,8 @@
 # Saturn development skill
 
-![AI Assisted](https://img.shields.io/badge/AI-Assisted-success?style=flat-square&logo=robot)
+![AI Assisted](https://img.shields.io/badge/%F0%9F%A4%96_AI-Assisted-success?style=flat-square)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
+![Platform: Sega Saturn](https://img.shields.io/badge/Platform-Sega_Saturn-0060A8?style=flat-square&logo=sega&logoColor=white)
 
 [English](#english) | [Français](#français)
 
