@@ -1,5 +1,7 @@
 # Saturn development skill
 
+![AI Assisted](https://img.shields.io/badge/AI-Assisted-success?style=flat-square&logo=robot)
+
 [English](#english) | [Français](#français)
 
 ## English
